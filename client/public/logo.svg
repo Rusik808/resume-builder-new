@@ -1,0 +1,16 @@
+<svg width="400" height="100" viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800&amp;display=swap');
+    .logo-text { 
+      font-family: 'Montserrat', sans-serif; 
+      font-size: 48px; 
+      font-weight: 800; 
+      fill: #0B0F19; 
+      letter-spacing: -1.5px; 
+    }
+    .logo-ai { 
+      fill: #2563EB; /* Яркий синий цвет для ИИ */
+    }
+  </style>
+  <text x="10" y="65" class="logo-text">resume<tspan class="logo-ai">.ai</tspan></text>
+</svg>

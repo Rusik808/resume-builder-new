@@ -1,0 +1,271 @@
+{
+  "common": {
+    "appName": "Конструктор резюме",
+    "aiResumeBuilder": "AI Конструктор резюме",
+    "new": "Новое",
+    "updatedOn": "Обновлено {{date}}",
+    "resumeNotFound": "Резюме не найдено",
+    "goToHome": "на главную страницу",
+    "present": "По настоящее время"
+  },
+  "nav": {
+    "greeting": "Привет, {{name}}",
+    "home": "Главная",
+    "features": "Функции",
+    "testimonials": "Отзывы",
+    "contact": "Контакты",
+    "logout": "Выйти"
+  },
+  "buttons": {
+    "getStarted": "Начать",
+    "login": "Войти",
+    "signUp": "Зарегистрироваться",
+    "tryDemo": "Попробовать демо",
+    "createResume": "Создать резюме",
+    "uploadExisting": "Загрузить резюме",
+    "create": "Создать резюме",
+    "upload": "Загрузить резюме",
+    "update": "Обновить",
+    "saveChanges": "Сохранить изменения",
+    "previous": "Назад",
+    "next": "Далее",
+    "share": "Поделиться",
+    "download": "Скачать",
+    "public": "Публичное",
+    "private": "Приватное",
+    "forgetPassword": "Забыли пароль?",
+    "clickHere": "нажмите здесь",
+    "addEducation": "Добавить образование",
+    "addExperience": "Добавить опыт",
+    "addProject": "Добавить проект",
+    "addSkill": "Добавить",
+    "aiEnhance": "Улучшить с помощью ИИ",
+    "enhanceWithAi": "Улучшить с ИИ",
+    "getStartedCta": "Начать",
+    "tryDemoShort": "Попробовать демо"
+  },
+  "home": {
+    "hero": {
+      "navHome": "Главная",
+      "navFeatures": "Функции",
+      "navTestimonials": "Отзывы",
+      "navContact": "Контакты",
+      "usedBy": "Более 10 000 пользователей",
+      "headline": "Получите работу мечты с {{ai}} резюме.",
+      "headlineAi": "резюме с ИИ",
+      "subtitle": "Создавайте, редактируйте и скачивайте профессиональные резюме с помощью умных инструментов ИИ.",
+      "trustedBy": "Нам доверяют ведущие компании"
+    },
+    "banner": {
+      "label": "Новое",
+      "title": "AI Конструктор резюме"
+    },
+    "cta": {
+      "title": "Создайте профессиональное резюме, которое поможет вам выделиться и получить работу."
+    },
+    "testimonials": {
+      "label": "Отзывы",
+      "title": "Не верьте нам на слово",
+      "description": "Узнайте, что говорят пользователи. Мы всегда улучшаем сервис и будем рады вашему отзыву.",
+      "cardText": "Radiant помог нам легко обойти конкурентов."
+    },
+    "features": {
+      "label": "Простой процесс",
+      "title": "Создайте резюме",
+      "description": "Удобный процесс позволяет создать профессиональное резюме за несколько минут с помощью умных инструментов ИИ.",
+      "analyticsTitle": "Аналитика в реальном времени",
+      "analyticsDescription": "Получайте мгновенную аналитику с наглядными дашбордами.",
+      "securityTitle": "Защита на уровне банка",
+      "securityDescription": "Сквозное шифрование, 2FA и соответствие стандартам GDPR.",
+      "reportsTitle": "Настраиваемые отчёты",
+      "reportsDescription": "Экспортируйте профессиональные отчёты для налоговой или внутреннего аудита."
+    },
+    "footer": {
+      "product": "Продукт",
+      "resources": "Ресурсы",
+      "legal": "Правовая информация",
+      "home": "Главная",
+      "support": "Поддержка",
+      "pricing": "Цены",
+      "affiliate": "Партнёрская программа",
+      "company": "Компания",
+      "blogs": "Блог",
+      "community": "Сообщество",
+      "careers": "Карьера",
+      "hiring": "Мы нанимаем!",
+      "about": "О нас",
+      "privacy": "Конфиденциальность",
+      "terms": "Условия",
+      "tagline": "Мы ценим каждого клиента — независимо от размера вашей аудитории.",
+      "copyright": "© 2026 Конструктор резюме"
+    }
+  },
+  "auth": {
+    "login": "Вход",
+    "signup": "Регистрация",
+    "pleaseStateToContinue": "Пожалуйста, выполните «{{state}}», чтобы продолжить",
+    "name": "Имя",
+    "email": "Email",
+    "password": "Пароль",
+    "dontHaveAccount": "Нет аккаунта?",
+    "alreadyHaveAccount": "Уже есть аккаунт?"
+  },
+  "dashboard": {
+    "welcome": "Добро пожаловать, {{name}}",
+    "createResume": "Создать резюме",
+    "uploadExisting": "Загрузить резюме",
+    "createResumeTitle": "Создать резюме",
+    "enterResumeTitle": "Введите название резюме",
+    "uploadResumeTitle": "Загрузить резюме",
+    "selectResumeFile": "Выберите файл резюме",
+    "uploadResume": "Загрузить резюме",
+    "editResumeTitle": "Редактировать название резюме",
+    "update": "Обновить",
+    "noEducation": "Образование ещё не добавлено.",
+    "noExperience": "Опыт работы ещё не добавлен.",
+    "noSkills": "Навыки ещё не добавлены.",
+    "noSkillsTip": "Добавьте технические и «мягкие» навыки выше.",
+    "noResumeFound": "Резюме не найдено",
+    "deleteConfirm": "Вы уверены, что хотите удалить это резюме?"
+  },
+  "builder": {
+    "backToDashboard": "Назад к панели",
+    "saveChanges": "Сохранить изменения",
+    "sections": {
+      "personalInfo": "Личная информация",
+      "summary": "Резюме",
+      "experience": "Опыт",
+      "education": "Образование",
+      "projects": "Проекты",
+      "skills": "Навыки"
+    },
+    "shareNotSupported": "Поделиться невозможно в этом браузере.",
+    "visibilityPublic": "Публичное",
+    "visibilityPrivate": "Приватное",
+    "download": "Скачать"
+  },
+  "forms": {
+    "personalInfo": {
+      "title": "Личная информация",
+      "subtitle": "Начните с заполнения личных данных",
+      "uploadImage": "загрузить фото",
+      "removeBackground": "Удалить фон",
+      "fields": {
+        "full_name": "Полное имя",
+        "email": "Email",
+        "phone": "Телефон",
+        "location": "Город",
+        "profession": "Профессия",
+        "linkedin": "Профиль LinkedIn",
+        "website": "Личный сайт"
+      },
+      "placeholder": "Введите {{field}}"
+    },
+    "education": {
+      "title": "Образование",
+      "subtitle": "Добавьте информацию об образовании",
+      "emptyTitle": "Образование ещё не добавлено.",
+      "emptySubtitle": "Нажмите «Добавить образование», чтобы начать.",
+      "entryTitle": "Образование №{{index}}",
+      "institutionPlaceholder": "Учебное заведение",
+      "degreePlaceholder": "Степень (например, бакалавр, магистр)",
+      "fieldPlaceholder": "Специальность",
+      "gpaPlaceholder": "Средний балл (необязательно)"
+    },
+    "experience": {
+      "title": "Профессиональный опыт",
+      "subtitle": "Добавьте опыт работы",
+      "emptyTitle": "Опыт работы ещё не добавлен.",
+      "emptySubtitle": "Нажмите «Добавить опыт», чтобы начать.",
+      "entryTitle": "Опыт №{{index}}",
+      "companyPlaceholder": "Название компании",
+      "positionPlaceholder": "Должность",
+      "current": "Работаю здесь сейчас",
+      "jobDescription": "Описание работы",
+      "aiEnhance": "Улучшить с ИИ",
+      "descriptionPlaceholder": "Опишите основные обязанности и достижения..."
+    },
+    "projects": {
+      "title": "Проекты",
+      "subtitle": "Добавьте свои проекты",
+      "entryTitle": "Проект №{{index}}",
+      "namePlaceholder": "Название проекта",
+      "typePlaceholder": "Тип проекта",
+      "descriptionPlaceholder": "Опишите проект..."
+    },
+    "skills": {
+      "title": "Навыки",
+      "subtitle": "Добавьте технические и «мягкие» навыки",
+      "inputPlaceholder": "Введите навык (например, JavaScript, управление проектами)",
+      "emptyTitle": "Навыки ещё не добавлены.",
+      "emptySubtitle": "Добавьте технические и «мягкие» навыки выше.",
+      "tip": "Совет:",
+      "tipText": "Добавьте 8–12 релевантных навыков: как технические (языки программирования, инструменты), так и «мягкие» (лидерство, коммуникация)."
+    },
+    "summary": {
+      "title": "Профессиональное резюме",
+      "subtitle": "Добавьте краткое резюме сюда",
+      "placeholder": "Напишите короткое резюме (3–4 предложения), подчеркивающее ключевые навыки и достижения...",
+      "tip": "Совет: будьте кратки (3–4 предложения) и сосредоточьтесь на самых релевантных достижениях и навыках."
+    }
+  },
+  "templates": {
+    "classic": {
+      "professionalSummary": "ПРОФЕССИОНАЛЬНОЕ РЕЗЮМЕ",
+      "professionalExperience": "ПРОФЕССИОНАЛЬНЫЙ ОПЫТ",
+      "projects": "ПРОЕКТЫ",
+      "education": "ОБРАЗОВАНИЕ",
+      "coreSkills": "КЛЮЧЕВЫЕ НАВЫКИ",
+      "gpa": "Средний балл: {{value}}",
+      "fieldOfStudy": "по специальности {{field}}"
+    },
+    "modern": {
+      "professionalSummary": "Профессиональное резюме",
+      "experience": "Опыт",
+      "projects": "Проекты",
+      "education": "Образование",
+      "skills": "Навыки",
+      "gpa": "Средний балл: {{value}}",
+      "fieldOfStudy": "по специальности {{field}}"
+    },
+    "minimal": {
+      "experience": "Опыт",
+      "projects": "Проекты",
+      "education": "Образование",
+      "skills": "Навыки",
+      "gpa": "Средний балл: {{value}}",
+      "fieldOfStudy": "по специальности {{field}}"
+    },
+    "minimalImage": {
+      "contact": "КОНТАКТЫ",
+      "education": "ОБРАЗОВАНИЕ",
+      "skills": "НАВЫКИ",
+      "summary": "РЕЗЮМЕ",
+      "experience": "ОПЫТ",
+      "projects": "ПРОЕКТЫ",
+      "professionFallback": "Профессия"
+    }
+  },
+  "templateSelector": {
+    "template": "Шаблон",
+    "classicName": "Классический",
+    "classicPreview": "Чистый классический формат резюме с чёткими разделами и профессиональной типографикой",
+    "modernName": "Современный",
+    "modernPreview": "Современный дизайн с акцентным цветом и актуальной типографикой",
+    "minimalImageName": "Минималистичный с фото",
+    "minimalImagePreview": "Минималистичный дизайн с одной фотографией и чистой типографикой",
+    "minimalName": "Минималистичный",
+    "minimalPreview": "Очень чистый дизайн, фокусирующий внимание на содержании"
+  },
+  "colorPicker": {
+    "accent": "Акцент"
+  },
+  "preview": {
+    "backToHome": "на главную страницу"
+  },
+  "language": {
+    "ru": "РУ",
+    "en": "EN"
+  }
+}
+
